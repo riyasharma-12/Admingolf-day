@@ -1,0 +1,66 @@
+{
+  "welcome": "Bienvenido",
+  "error": {
+    "generic": "Ocurrió un error",
+    "notFound": "Recurso no encontrado",
+    "unauthorized": "Acceso no autorizado",
+    "validation": "Error de validación",
+    "internalServer": "Error interno del servidor"
+  },
+  "auth": {
+    "registerSuccess": "Usuario registrado exitosamente",
+    "loginSuccess": "Inicio de sesión exitoso",
+    "logoutSuccess": "Cierre de sesión exitoso",
+    "invalidCredentials": "Correo electrónico o contraseña inválidos",
+    "userExists": "Ya existe un usuario con este correo electrónico",
+    "userNotFound": "No hay usuario registrado con este correo electrónico",
+    "authenticationRequired": "Autenticación requerida",
+    "invalidToken": "Token inválido o expirado",
+    "tokenRefreshed": "Token actualizado exitosamente",
+    "userRetrieved": "Usuario obtenido exitosamente",
+    "authenticationFailed": "Autenticación fallida",
+    "profileRetrieved": "Perfil obtenido exitosamente",
+    "profileUpdated": "Perfil actualizado exitosamente",
+    "emailVerified": "Correo electrónico verificado exitosamente",
+    "emailAlreadyVerified": "El correo electrónico ya está verificado",
+    "emailRequired": "El correo electrónico es requerido",
+    "otpResent": "OTP reenviado exitosamente",
+    "tokenNotFound": "Token de verificación no encontrado. Por favor solicite un nuevo OTP.",
+    "invalidOTP": "OTP inválido",
+    "otpExpired": "El OTP ha expirado. Por favor solicite uno nuevo.",
+    "verificationFailed": "Error al verificar el correo electrónico",
+    "resendOTPFailed": "Error al reenviar el OTP",
+    "emailSendFailed": "Error al enviar el correo electrónico. Por favor verifique su configuración de correo o intente más tarde.",
+    "forgotPasswordFailed": "Error al procesar la solicitud de recuperación de contraseña. Por favor intente más tarde.",
+    "forgotPasswordSuccess": "Se ha enviado un OTP de restablecimiento de contraseña a su correo electrónico.",
+    "passwordResetSuccess": "La contraseña se ha restablecido exitosamente"
+  },
+  "reservation": {
+    "productReserved": "Producto reservado exitosamente",
+    "reservedGiftsRetrieved": "Regalos reservados recuperados exitosamente",
+    "canceled": "Reserva cancelada exitosamente",
+    "productNotFound": "Producto no encontrado",
+    "alreadyReserved": "El producto ya está reservado por otro usuario",
+    "notFound": "Reserva no encontrada",
+    "unauthorized": "No autorizado para cancelar esta reserva",
+    "reserveFailed": "Error al reservar el producto",
+    "getReservedGiftsFailed": "Error al obtener los regalos reservados",
+    "cancelFailed": "Error al cancelar la reserva",
+    "passwordVerificationFailed": "Error al verificar la contraseña"
+  },
+  "api": {
+    "responses": {
+      "created": "Recurso creado exitosamente",
+      "noContent": "Sin contenido",
+      "operationSuccessful": "Operación exitosa",
+      "serverHealthy": "El servidor está funcionando correctamente"
+    },
+    "errors": {
+      "validationFailed": "Validación fallida",
+      "versionNotSupported": "La versión de API '{{version}}' no es compatible",
+      "tooManyRequests": "Demasiadas solicitudes, por favor intente más tarde",
+      "tooManyAuthAttempts": "Demasiados intentos de autenticación, por favor intente más tarde"
+    }
+  }
+}
+

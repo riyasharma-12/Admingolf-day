@@ -1,0 +1,51 @@
+<mjml>
+  <mj-head>
+    <mj-title>Verify Your Email</mj-title>
+    <mj-preview>Please verify your email address to complete your registration.</mj-preview>
+  </mj-head>
+  <mj-body>
+    <mj-section>
+      <mj-column>
+        <mj-text align="center" font-size="32px" font-weight="bold" color="#4CAF50" padding-bottom="20px">
+          Verify Your Email Address
+        </mj-text>
+        <mj-text font-size="16px" line-height="24px" color="#333333">
+          Hi {{firstName}},
+        </mj-text>
+        <mj-text font-size="16px" line-height="24px" color="#333333">
+          Please verify your email address by clicking the button below:
+        </mj-text>
+        <mj-button
+          href="{{verificationUrl}}"
+          background-color="#4CAF50"
+          color="#ffffff"
+          font-size="16px"
+          font-weight="bold"
+          border-radius="5px"
+          padding="15px 30px"
+          align="center"
+          padding-top="30px"
+          padding-bottom="30px">
+          Verify Email
+        </mj-button>
+        <mj-text font-size="14px" line-height="20px" color="#666666" padding-top="20px">
+          Or copy and paste this link into your browser:
+        </mj-text>
+        <mj-text font-size="14px" line-height="20px" color="#666666" padding-top="10px">
+          {{verificationUrl}}
+        </mj-text>
+        <mj-text font-size="14px" line-height="20px" color="#999999" padding-top="20px">
+          This link will expire in 24 hours.
+        </mj-text>
+        <mj-text font-size="14px" line-height="20px" color="#666666" padding-top="20px">
+          If you didn't create an account with {{appName}}, please ignore this email.
+        </mj-text>
+        <mj-text font-size="16px" line-height="24px" color="#333333" padding-top="20px">
+          Best regards,<br />
+          The {{appName}} Team
+        </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
+

@@ -1,0 +1,32 @@
+<mjml>
+  <mj-head>
+    <mj-title>Welcome to {{appName}}</mj-title>
+    <mj-preview>Welcome to {{appName}}! Thank you for joining us.</mj-preview>
+  </mj-head>
+  <mj-body>
+    <mj-section>
+      <mj-column>
+        <mj-text align="center" font-size="32px" font-weight="bold" color="#4CAF50" padding-bottom="20px">
+          Welcome to {{appName}}!
+        </mj-text>
+        <mj-text font-size="16px" line-height="24px" color="#333333">
+          Hi {{firstName}},
+        </mj-text>
+        <mj-text font-size="16px" line-height="24px" color="#333333">
+          Thank you for joining {{appName}}! We're excited to have you on board.
+        </mj-text>
+        <mj-text font-size="16px" line-height="24px" color="#333333">
+          Your account has been successfully created. You can now start using all our features.
+        </mj-text>
+        <mj-text font-size="16px" line-height="24px" color="#333333">
+          If you have any questions, feel free to reach out to our support team.
+        </mj-text>
+        <mj-text font-size="16px" line-height="24px" color="#333333" padding-top="20px">
+          Best regards,<br />
+          The {{appName}} Team
+        </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
+

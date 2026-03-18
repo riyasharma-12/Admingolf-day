@@ -1,0 +1,77 @@
+{
+  "welcome": "Welcome",
+  "error": {
+    "generic": "An error occurred",
+    "notFound": "Resource not found",
+    "unauthorized": "Unauthorized access",
+    "validation": "Validation error",
+    "internalServer": "Internal server error"
+  },
+  "auth": {
+    "registerSuccess": "User registered successfully",
+    "loginSuccess": "Login successful",
+    "logoutSuccess": "Logout successful",
+    "invalidCredentials": "Invalid email or password",
+    "userExists": "User with this Mobile number already exists",
+    "userNotFound": "User not found",
+    "authenticationRequired": "Authentication required",
+    "invalidToken": "Invalid or expired token",
+    "tokenRefreshed": "Token refreshed successfully",
+    "userRetrieved": "User retrieved successfully",
+    "authenticationFailed": "Authentication failed",
+    "profileRetrieved": "Profile retrieved successfully",
+    "profileUpdated": "Profile updated successfully",
+    "emailVerified": "Email verified successfully",
+    "emailAlreadyVerified": "Email already verified",
+    "emailRequired": "Email is required",
+    "otpResent": "OTP resent successfully",
+    "tokenNotFound": "Verification token not found. Please request a new OTP.",
+    "invalidOTP": "Invalid OTP",
+    "otpExpired": "OTP has expired. Please request a new one.",
+    "verificationFailed": "Failed to verify email",
+    "resendOTPFailed": "Failed to resend OTP",
+    "emailSendFailed": "Failed to send email. Please check your email configuration or try again later.",
+    "forgotPasswordFailed": "Failed to process forgot password request. Please try again later.",
+    "forgotPasswordSuccess": "Password reset OTP has been sent to your email.",
+    "passwordResetSuccess": "Password has been reset successfully"
+  },
+  "reservation": {
+    "productReserved": "Product reserved successfully",
+    "reservedGiftsRetrieved": "Reserved gifts retrieved successfully",
+    "canceled": "Reservation canceled successfully",
+    "productNotFound": "Product not found",
+    "alreadyReserved": "Product is already reserved by another user",
+    "notFound": "Reservation not found",
+    "unauthorized": "Unauthorized to cancel this reservation",
+    "reserveFailed": "Failed to reserve product",
+    "getReservedGiftsFailed": "Failed to get reserved gifts",
+    "cancelFailed": "Failed to cancel reservation",
+    "passwordVerificationFailed": "Failed to verify password"
+  },
+  "admin": {
+    "usersRetrieved": "Users retrieved successfully",
+    "usersFetchFailed": "Failed to fetch users",
+    "themesRetrieved": "Themes retrieved successfully",
+    "themesFetchFailed": "Failed to fetch themes",
+    "themeCreated": "Theme created successfully",
+    "themeCreateFailed": "Failed to create theme",
+    "themeStatusUpdated": "Theme status updated successfully",
+    "themeStatusUpdateFailed": "Failed to update theme status",
+    "themeUpdated": "Theme updated successfully",
+    "themeUpdateFailed": "Failed to update theme"
+  },
+  "api": {
+    "responses": {
+      "created": "Resource created successfully",
+      "noContent": "No content",
+      "operationSuccessful": "Operation successful",
+      "serverHealthy": "Server is healthy"
+    },
+    "errors": {
+      "validationFailed": "Validation failed",
+      "versionNotSupported": "API version '{{version}}' is not supported",
+      "tooManyRequests": "Too many requests, please try again later",
+      "tooManyAuthAttempts": "Too many authentication attempts, please try again later"
+    }
+  }
+}

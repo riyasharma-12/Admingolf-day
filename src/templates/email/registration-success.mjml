@@ -1,0 +1,79 @@
+<mjml>
+  <mj-head>
+    <mj-title>Welcome to zen-research - Registration Successful</mj-title>
+  </mj-head>
+  <mj-body background-color="#f4f4f4">
+    <!-- Header -->
+    <mj-section background-color="#667eea" padding="40px 20px">
+      <mj-column>
+        <mj-text align="center" color="#ffffff" font-size="28px" font-weight="700" font-family="Helvetica, Arial, sans-serif">
+          Welcome to zen-research!
+        </mj-text>
+        <mj-text align="center" color="#ffffff" font-size="16px" padding-top="10px" font-family="Helvetica, Arial, sans-serif">
+          Your account has been successfully created
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Main Content -->
+    <mj-section background-color="#ffffff" padding="40px 20px">
+      <mj-column>
+        <mj-text font-size="18px" color="#333333" font-weight="600" font-family="Helvetica, Arial, sans-serif" padding-bottom="10px">
+          Hello {{firstName}},
+        </mj-text>
+        
+        <mj-text font-size="16px" color="#555555" line-height="24px" font-family="Helvetica, Arial, sans-serif" padding-bottom="20px">
+          Thank you for joining {{appName}}! We're thrilled to have you on board and excited to help you get started.
+        </mj-text>
+
+        <mj-text font-size="16px" color="#555555" line-height="24px" font-family="Helvetica, Arial, sans-serif" padding-bottom="20px">
+          Your account has been successfully created with the following details:
+        </mj-text>
+
+        <!-- Account Details Box -->
+        <mj-section background-color="#f8f9fa" border-radius="8px" padding="20px">
+          <mj-column>
+            <mj-text font-size="14px" color="#333333" font-weight="600" font-family="Helvetica, Arial, sans-serif" padding-bottom="10px">
+              Account Information:
+            </mj-text>
+            <mj-text font-size="14px" color="#666666" line-height="20px" font-family="Helvetica, Arial, sans-serif">
+              <strong>Email:</strong> {{email}}<br/>
+              <strong>Name:</strong> {{firstName}} {{lastName}}<br/>
+              <strong>Registration Date:</strong> {{registrationDate}}
+            </mj-text>
+          </mj-column>
+        </mj-section>
+
+        <mj-text font-size="16px" color="#555555" line-height="24px" font-family="Helvetica, Arial, sans-serif" padding-top="30px" padding-bottom="10px">
+          You can now start using all our features and services. If you have any questions or need assistance, our support team is here to help.
+        </mj-text>
+
+        <mj-button background-color="#667eea" color="#ffffff" font-size="16px" border-radius="6px" padding="15px 30px" href="{{loginUrl}}" font-family="Helvetica, Arial, sans-serif">
+          Get Started
+        </mj-button>
+
+        <mj-text font-size="14px" color="#888888" line-height="20px" font-family="Helvetica, Arial, sans-serif" padding-top="30px">
+          If you didn't create this account, please ignore this email or contact our support team.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-section background-color="#f8f9fa" padding="30px 20px">
+      <mj-column>
+        <mj-text align="center" font-size="14px" color="#666666" font-family="Helvetica, Arial, sans-serif" padding-bottom="10px">
+          Best regards,<br/>
+          <strong>The {{appName}} Team</strong>
+        </mj-text>
+        <mj-divider border-color="#e0e0e0" border-width="1px" padding="20px 0" />
+        <mj-text align="center" font-size="12px" color="#999999" font-family="Helvetica, Arial, sans-serif">
+          &copy; {{currentYear}} {{appName}}. All rights reserved.
+        </mj-text>
+        <mj-text align="center" font-size="12px" color="#999999" font-family="Helvetica, Arial, sans-serif" padding-top="10px">
+          This is an automated email. Please do not reply to this message.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
+

@@ -1,0 +1,51 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id              String   @id @default(uuid())
+  email           String   @unique
+  password        String
+  role            Role
+
+  fullName        String?  // For PARENT
+  schoolName      String?  // For SCHOOL
+  clubName        String?  // For CLUB
+
+  mobile          String?
+  province        String?
+  city             String?
+  address         String?
+
+  consentAccepted Boolean
+
+  isEmailVerified Boolean  @default(false)
+
+  status          UserStatus @default(PENDING) // PENDING until approved if SCHOOL/CLUB
+
+  otp             String?
+  otpExpiry       DateTime?
+
+  createdAt       DateTime  @default(now())
+}
+
+enum UserStatus {
+  PENDING     // waiting for admin approval
+  APPROVED
+  REJECTED
+}
+
+enum Role {
+  ADMIN       // platform admin
+  SCHOOL
+  CLUB
+  PARENT
+}
